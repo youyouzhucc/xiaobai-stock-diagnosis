@@ -1,8 +1,20 @@
 {
-  "date": "2026-11-27",
-  "generatedAt": "2026-11-27 21:43",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30 23:12",
   "source": "东方财富新股申购报表（交易所公布排期）",
   "upcoming": [
+    {
+      "code": "920113",
+      "name": "邦泽创科",
+      "board": "bse",
+      "market": "北交所",
+      "price": 32.52,
+      "pe": null,
+      "applyDate": "2026-12-02",
+      "listDate": "",
+      "ballotDate": "2026-12-07",
+      "lots": 7000000
+    },
     {
       "code": "301661",
       "name": "猎奇智能",
@@ -26,18 +38,6 @@
       "listDate": "",
       "ballotDate": "2026-11-30",
       "lots": 1646761
-    },
-    {
-      "code": "688845",
-      "name": "傲拓科技",
-      "board": "star",
-      "market": "科创板",
-      "price": 18.18,
-      "pe": 24.03,
-      "applyDate": "2026-11-23",
-      "listDate": "",
-      "ballotDate": "2026-11-25",
-      "lots": 12083000
     }
   ],
   "recent": [
