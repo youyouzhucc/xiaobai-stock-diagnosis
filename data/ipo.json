@@ -1,8 +1,20 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04 13:06",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07 23:02",
   "source": "东方财富新股申购报表（交易所公布排期）",
   "upcoming": [
+    {
+      "code": "688815",
+      "name": "羲禾科技",
+      "board": "star",
+      "market": "科创板",
+      "price": null,
+      "pe": null,
+      "applyDate": "2026-12-16",
+      "listDate": "",
+      "ballotDate": "2026-12-18",
+      "lots": 7811000
+    },
     {
       "code": "301639",
       "name": "优邦科技",
@@ -16,6 +28,18 @@
       "lots": 6800000
     },
     {
+      "code": "920097",
+      "name": "泓毅股份",
+      "board": "bse",
+      "market": "北交所",
+      "price": 13.49,
+      "pe": 9.76,
+      "applyDate": "2026-12-09",
+      "listDate": "",
+      "ballotDate": "2026-12-14",
+      "lots": 38019300
+    },
+    {
       "code": "920113",
       "name": "邦泽创科",
       "board": "bse",
@@ -25,19 +49,7 @@
       "applyDate": "2026-12-02",
       "listDate": "",
       "ballotDate": "2026-12-07",
-      "lots": 7000000
-    },
-    {
-      "code": "301661",
-      "name": "猎奇智能",
-      "board": "sz",
-      "market": "深交所其他",
-      "price": 97.53,
-      "pe": 31.3,
-      "applyDate": "2026-11-26",
-      "listDate": "",
-      "ballotDate": "2026-11-30",
-      "lots": 4812500
+      "lots": 8500000
     }
   ],
   "recent": [
