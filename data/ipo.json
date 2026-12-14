@@ -1,15 +1,39 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12 04:42",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15 04:40",
   "source": "东方财富新股申购报表（交易所公布排期）",
   "upcoming": [
+    {
+      "code": "920316",
+      "name": "鑫巨宏",
+      "board": "bse",
+      "market": "北交所",
+      "price": null,
+      "pe": null,
+      "applyDate": "2026-12-23",
+      "listDate": "",
+      "ballotDate": "2026-12-28",
+      "lots": 2758000
+    },
+    {
+      "code": "301698",
+      "name": "宇隆科技",
+      "board": "sz",
+      "market": "深交所其他",
+      "price": null,
+      "pe": null,
+      "applyDate": "2026-12-22",
+      "listDate": "",
+      "ballotDate": "2026-12-24",
+      "lots": 15492000
+    },
     {
       "code": "688815",
       "name": "羲禾科技",
       "board": "star",
       "market": "科创板",
-      "price": null,
-      "pe": null,
+      "price": 88.7,
+      "pe": 69.31,
       "applyDate": "2026-12-16",
       "listDate": "",
       "ballotDate": "2026-12-18",
@@ -88,18 +112,6 @@
       "listDate": "2026-12-02",
       "ballotDate": "2026-11-25",
       "lots": 12083000
-    },
-    {
-      "code": "920067",
-      "name": "华晟智能",
-      "board": "bse",
-      "market": "北交所",
-      "price": 23.52,
-      "pe": 13.88,
-      "applyDate": "2026-11-11",
-      "listDate": "2026-11-23",
-      "ballotDate": "2026-11-16",
-      "lots": 14166667
     }
   ]
 }
