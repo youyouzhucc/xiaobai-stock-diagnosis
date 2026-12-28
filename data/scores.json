@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24 19:21",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28 20:57",
   "count": 30,
   "items": {
     "300015": {
@@ -34,28 +34,28 @@
         ]
       },
       "stats": {
-        "pos": 29.5,
-        "last": 8.94,
-        "ma20": 8.9,
-        "ma60": 8.58,
+        "pos": 29.1,
+        "last": 8.92,
+        "ma20": 8.91,
+        "ma60": 8.61,
         "high": 11.97,
         "low": 7.67,
         "highDate": "2026-01-13",
         "lowDate": "2026-10-15",
         "count": 250,
-        "ret20": 3,
-        "ret60": 11.6,
-        "vol": 25.7,
+        "ret20": 1.5,
+        "ret60": 13.5,
+        "vol": 25.5,
         "mdd": -33.4
       },
-      "dividendYield": 2.01
+      "dividendYield": 2.02
     },
     "300059": {
       "name": "东方财富",
-      "total": 76,
+      "total": 73,
       "base": 80,
       "val": 87,
-      "trend": 55,
+      "trend": 42,
       "risk": 70,
       "weights": 4,
       "financial": true,
@@ -80,18 +80,18 @@
         ]
       },
       "stats": {
-        "pos": 7.8,
-        "last": 17.84,
-        "ma20": 18.24,
+        "pos": 9.1,
+        "last": 17.95,
+        "ma20": 18.13,
         "ma60": 18.22,
         "high": 25.61,
         "low": 17.18,
         "highDate": "2026-01-14",
         "lowDate": "2026-10-09",
         "count": 250,
-        "ret20": 1.8,
-        "ret60": -4.3,
-        "vol": 31.2,
+        "ret20": -5.3,
+        "ret60": 0.4,
+        "vol": 30.7,
         "mdd": -30.9
       },
       "dividendYield": 0.56
@@ -100,8 +100,8 @@
       "name": "汇川技术",
       "total": 66,
       "base": 59,
-      "val": 71,
-      "trend": 78,
+      "val": 72,
+      "trend": 74,
       "risk": 59,
       "weights": 4,
       "financial": false,
@@ -127,28 +127,28 @@
         ]
       },
       "stats": {
-        "pos": 34.2,
-        "last": 60.22,
-        "ma20": 56.01,
-        "ma60": 53.95,
+        "pos": 30.1,
+        "last": 58.8,
+        "ma20": 56.38,
+        "ma60": 54.2,
         "high": 83.29,
         "low": 48.24,
         "highDate": "2026-05-26",
         "lowDate": "2026-10-15",
         "count": 250,
-        "ret20": 16.8,
-        "ret60": 14.8,
+        "ret20": 4.7,
+        "ret60": 13,
         "vol": 36.9,
         "mdd": -38.8
       },
-      "dividendYield": 1.26
+      "dividendYield": 1.29
     },
     "300750": {
       "name": "宁德时代",
-      "total": 66,
+      "total": 68,
       "base": 67,
-      "val": 93,
-      "trend": 38,
+      "val": 92,
+      "trend": 47,
       "risk": 39,
       "weights": 4,
       "financial": false,
@@ -174,29 +174,29 @@
         ]
       },
       "stats": {
-        "pos": 3.2,
-        "last": 206.41,
-        "ma20": 208.16,
-        "ma60": 237.36,
+        "pos": 4.2,
+        "last": 208.88,
+        "ma20": 207.19,
+        "ma60": 234.53,
         "high": 467.35,
         "low": 197.66,
         "highDate": "2026-05-07",
         "lowDate": "2026-12-09",
         "count": 250,
-        "ret20": 1.1,
-        "ret60": -31.4,
-        "vol": 46.6,
+        "ret20": -4.5,
+        "ret60": -28.5,
+        "vol": 46.5,
         "mdd": -56.5
       },
-      "dividendYield": 4.05
+      "dividendYield": 4.01
     },
     "300760": {
       "name": "迈瑞医疗",
       "total": 74,
       "base": 85,
-      "val": 66,
-      "trend": 63,
-      "risk": 71,
+      "val": 65,
+      "trend": 64,
+      "risk": 72,
       "weights": 4,
       "financial": false,
       "keys": {
@@ -221,28 +221,28 @@
         ]
       },
       "stats": {
-        "pos": 65.1,
-        "last": 181.35,
-        "ma20": 183.14,
-        "ma60": 177,
+        "pos": 67.2,
+        "last": 183.08,
+        "ma20": 183.38,
+        "ma60": 177.93,
         "high": 209.93,
         "low": 128.03,
         "highDate": "2026-01-14",
         "lowDate": "2026-06-29",
         "count": 250,
-        "ret20": 0.3,
-        "ret60": 17.6,
-        "vol": 25.1,
+        "ret20": 2.6,
+        "ret60": 16.6,
+        "vol": 24.4,
         "mdd": -35.6
       },
-      "dividendYield": 2.31
+      "dividendYield": 2.29
     },
     "600030": {
       "name": "中信证券",
-      "total": 73,
+      "total": 75,
       "base": 71,
-      "val": 91,
-      "trend": 46,
+      "val": 89,
+      "trend": 57,
       "risk": 85,
       "weights": 4,
       "financial": true,
@@ -266,28 +266,28 @@
         ]
       },
       "stats": {
-        "pos": 26.5,
-        "last": 25.09,
-        "ma20": 25.42,
-        "ma60": 25.46,
+        "pos": 32.4,
+        "last": 25.47,
+        "ma20": 25.34,
+        "ma60": 25.43,
         "high": 29.88,
         "low": 23.36,
         "highDate": "2026-07-01",
         "lowDate": "2026-04-07",
         "count": 250,
-        "ret20": 1.5,
-        "ret60": -6.3,
-        "vol": 22.1,
+        "ret20": -3.1,
+        "ret60": -1.8,
+        "vol": 21.8,
         "mdd": -20.3
       },
-      "dividendYield": 2.79
+      "dividendYield": 2.75
     },
     "600036": {
       "name": "招商银行",
-      "total": 72,
+      "total": 74,
       "base": 67,
-      "val": 77,
-      "trend": 66,
+      "val": 76,
+      "trend": 78,
       "risk": 91,
       "weights": 4,
       "financial": true,
@@ -311,28 +311,28 @@
         ]
       },
       "stats": {
-        "pos": 96.4,
-        "last": 43.8,
-        "ma20": 42.54,
-        "ma60": 42.58,
-        "high": 44.16,
+        "pos": 99.5,
+        "last": 44.22,
+        "ma20": 42.73,
+        "ma60": 42.69,
+        "high": 44.27,
         "low": 34.28,
-        "highDate": "2026-11-20",
+        "highDate": "2026-12-28",
         "lowDate": "2026-07-01",
         "count": 250,
-        "ret20": 1,
-        "ret60": 7.9,
+        "ret20": 5.3,
+        "ret60": 8.8,
         "vol": 16.6,
         "mdd": -15.3
       },
-      "dividendYield": 4.6
+      "dividendYield": 6.92
     },
     "600276": {
       "name": "恒瑞医药",
-      "total": 72,
+      "total": 70,
       "base": 82,
-      "val": 74,
-      "trend": 49,
+      "val": 75,
+      "trend": 37,
       "risk": 71,
       "weights": 4,
       "financial": false,
@@ -358,27 +358,27 @@
         ]
       },
       "stats": {
-        "pos": 8.4,
-        "last": 43.88,
-        "ma20": 47.42,
-        "ma60": 47.38,
+        "pos": 4.6,
+        "last": 42.99,
+        "ma20": 46.83,
+        "ma60": 47.33,
         "high": 65.63,
         "low": 41.89,
         "highDate": "2026-01-13",
         "lowDate": "2026-09-11",
         "count": 250,
-        "ret20": -7.3,
-        "ret60": -3.7,
+        "ret20": -12.3,
+        "ret60": -3.3,
         "vol": 27.3,
         "mdd": -33.7
       },
-      "dividendYield": 0.46
+      "dividendYield": 0.47
     },
     "600519": {
       "name": "贵州茅台",
       "total": 79,
       "base": 94,
-      "val": 57,
+      "val": 58,
       "trend": 81,
       "risk": 82,
       "weights": 4,
@@ -405,18 +405,18 @@
         ]
       },
       "stats": {
-        "pos": 96.9,
-        "last": 1526.75,
-        "ma20": 1492.04,
-        "ma60": 1395.83,
-        "high": 1539.75,
+        "pos": 95.1,
+        "last": 1528,
+        "ma20": 1500.69,
+        "ma60": 1406.33,
+        "high": 1548.58,
         "low": 1125.41,
-        "highDate": "2026-12-23",
+        "highDate": "2026-12-28",
         "lowDate": "2026-06-29",
         "count": 250,
-        "ret20": 5.8,
-        "ret60": 24.6,
-        "vol": 21.9,
+        "ret20": 6.1,
+        "ret60": 25.4,
+        "vol": 21.7,
         "mdd": -23.9
       },
       "dividendYield": 5.08
@@ -425,8 +425,8 @@
       "name": "海尔智家",
       "total": 72,
       "base": 62,
-      "val": 83,
-      "trend": 75,
+      "val": 82,
+      "trend": 77,
       "risk": 73,
       "weights": 4,
       "financial": false,
@@ -452,352 +452,28 @@
         ]
       },
       "stats": {
-        "pos": 54.8,
-        "last": 23.03,
-        "ma20": 22.83,
-        "ma60": 21.59,
+        "pos": 57.4,
+        "last": 23.25,
+        "ma20": 22.95,
+        "ma60": 21.69,
         "high": 26.86,
         "low": 18.38,
         "highDate": "2025-12-17",
         "lowDate": "2026-06-22",
         "count": 250,
-        "ret20": 2.1,
-        "ret60": 14,
+        "ret20": 6.2,
+        "ret60": 15.3,
         "vol": 26.9,
         "mdd": -30.7
       },
-      "dividendYield": 3.87
+      "dividendYield": 3.83
     },
     "600809": {
       "name": "山西汾酒",
       "total": 78,
       "base": 86,
-      "val": 72,
+      "val": 71,
       "trend": 83,
-      "risk": 52,
-      "weights": 4,
-      "financial": false,
-      "keys": {
-        "base": [
-          "roe",
-          "margin",
-          "debt",
-          "cash"
-        ],
-        "val": [
-          "pe",
-          "pb",
-          "pos"
-        ],
-        "trend": [
-          "ma",
-          "ret"
-        ],
-        "risk": [
-          "vol",
-          "mdd"
-        ]
-      },
-      "stats": {
-        "pos": 67.1,
-        "last": 150.99,
-        "ma20": 147.39,
-        "ma60": 130.4,
-        "high": 177.41,
-        "low": 97.08,
-        "highDate": "2026-02-05",
-        "lowDate": "2026-07-10",
-        "count": 250,
-        "ret20": 14.5,
-        "ret60": 32.4,
-        "vol": 41.1,
-        "mdd": -43.4
-      },
-      "dividendYield": 4.34
-    },
-    "600887": {
-      "name": "伊利股份",
-      "total": 74,
-      "base": 73,
-      "val": 67,
-      "trend": 79,
-      "risk": 88,
-      "weights": 4,
-      "financial": false,
-      "keys": {
-        "base": [
-          "roe",
-          "margin",
-          "debt",
-          "cash"
-        ],
-        "val": [
-          "pe",
-          "pb",
-          "pos"
-        ],
-        "trend": [
-          "ma",
-          "ret"
-        ],
-        "risk": [
-          "vol",
-          "mdd"
-        ]
-      },
-      "stats": {
-        "pos": 89.2,
-        "last": 33.75,
-        "ma20": 33.55,
-        "ma60": 30.84,
-        "high": 35.01,
-        "low": 23.34,
-        "highDate": "2026-12-15",
-        "lowDate": "2026-07-01",
-        "count": 250,
-        "ret20": 2.2,
-        "ret60": 27.4,
-        "vol": 21.4,
-        "mdd": -15.6
-      },
-      "dividendYield": 5.33
-    },
-    "600900": {
-      "name": "长江电力",
-      "total": 73,
-      "base": 73,
-      "val": 67,
-      "trend": 73,
-      "risk": 95,
-      "weights": 4,
-      "financial": false,
-      "keys": {
-        "base": [
-          "roe",
-          "margin",
-          "debt",
-          "cash"
-        ],
-        "val": [
-          "pe",
-          "pb",
-          "pos"
-        ],
-        "trend": [
-          "ma",
-          "ret"
-        ],
-        "risk": [
-          "vol",
-          "mdd"
-        ]
-      },
-      "stats": {
-        "pos": 83.1,
-        "last": 30.92,
-        "ma20": 30.73,
-        "ma60": 30.13,
-        "high": 32.25,
-        "low": 24.38,
-        "highDate": "2026-11-25",
-        "lowDate": "2026-01-29",
-        "count": 250,
-        "ret20": -2.8,
-        "ret60": 10.1,
-        "vol": 15.7,
-        "mdd": -9
-      },
-      "dividendYield": 3.23
-    },
-    "601012": {
-      "name": "隆基绿能",
-      "total": 39,
-      "base": 22,
-      "val": 56,
-      "trend": 38,
-      "risk": 61,
-      "weights": 4,
-      "financial": false,
-      "keys": {
-        "base": [
-          "roe",
-          "margin",
-          "debt"
-        ],
-        "val": [
-          "pe",
-          "pb",
-          "pos"
-        ],
-        "trend": [
-          "ma",
-          "ret"
-        ],
-        "risk": [
-          "vol",
-          "mdd"
-        ]
-      },
-      "stats": {
-        "pos": 0.4,
-        "last": 10.15,
-        "ma20": 10.72,
-        "ma60": 11.1,
-        "high": 20.05,
-        "low": 10.11,
-        "highDate": "2026-01-26",
-        "lowDate": "2026-12-24",
-        "count": 250,
-        "ret20": -5.1,
-        "ret60": -11,
-        "vol": 27.6,
-        "mdd": -47.5
-      },
-      "dividendYield": null
-    },
-    "601088": {
-      "name": "中国神华",
-      "total": 71,
-      "base": 69,
-      "val": 69,
-      "trend": 73,
-      "risk": 78,
-      "weights": 4,
-      "financial": false,
-      "keys": {
-        "base": [
-          "roe",
-          "margin",
-          "debt",
-          "cash"
-        ],
-        "val": [
-          "pe",
-          "pb",
-          "pos"
-        ],
-        "trend": [
-          "ma",
-          "ret"
-        ],
-        "risk": [
-          "vol",
-          "mdd"
-        ]
-      },
-      "stats": {
-        "pos": 90,
-        "last": 51.37,
-        "ma20": 50.24,
-        "ma60": 49.86,
-        "high": 53,
-        "low": 36.72,
-        "highDate": "2026-11-26",
-        "lowDate": "2026-06-30",
-        "count": 250,
-        "ret20": -3.1,
-        "ret60": 11.1,
-        "vol": 27.6,
-        "mdd": -24
-      },
-      "dividendYield": 3.91
-    },
-    "601166": {
-      "name": "兴业银行",
-      "total": 63,
-      "base": 39,
-      "val": 81,
-      "trend": 72,
-      "risk": 89,
-      "weights": 4,
-      "financial": true,
-      "keys": {
-        "base": [
-          "roe",
-          "cash"
-        ],
-        "val": [
-          "pe",
-          "pb",
-          "pos"
-        ],
-        "trend": [
-          "ma",
-          "ret"
-        ],
-        "risk": [
-          "vol",
-          "mdd"
-        ]
-      },
-      "stats": {
-        "pos": 79.1,
-        "last": 19.77,
-        "ma20": 19.53,
-        "ma60": 19.28,
-        "high": 20.65,
-        "low": 16.44,
-        "highDate": "2026-11-25",
-        "lowDate": "2026-06-29",
-        "count": 250,
-        "ret20": -3.7,
-        "ret60": 10.6,
-        "vol": 16.1,
-        "mdd": -18.8
-      },
-      "dividendYield": 5.39
-    },
-    "601318": {
-      "name": "中国平安",
-      "total": 73,
-      "base": 69,
-      "val": 91,
-      "trend": 57,
-      "risk": 75,
-      "weights": 4,
-      "financial": true,
-      "keys": {
-        "base": [
-          "roe",
-          "cash"
-        ],
-        "val": [
-          "pe",
-          "pb",
-          "pos"
-        ],
-        "trend": [
-          "ma",
-          "ret"
-        ],
-        "risk": [
-          "vol",
-          "mdd"
-        ]
-      },
-      "stats": {
-        "pos": 31.9,
-        "last": 54.3,
-        "ma20": 54.79,
-        "ma60": 53.74,
-        "high": 72.15,
-        "low": 45.92,
-        "highDate": "2026-01-06",
-        "lowDate": "2026-06-29",
-        "count": 250,
-        "ret20": -0.5,
-        "ret60": 0.8,
-        "vol": 18.4,
-        "mdd": -35.4
-      },
-      "dividendYield": 5.03
-    },
-    "601899": {
-      "name": "紫金矿业",
-      "total": 77,
-      "base": 84,
-      "val": 91,
-      "trend": 55,
       "risk": 53,
       "weights": 4,
       "financial": false,
@@ -823,29 +499,29 @@
         ]
       },
       "stats": {
-        "pos": 11.6,
-        "last": 25.06,
-        "ma20": 24.77,
-        "ma60": 26.74,
-        "high": 44.14,
-        "low": 22.56,
-        "highDate": "2026-01-29",
-        "lowDate": "2026-11-20",
+        "pos": 69.7,
+        "last": 153.1,
+        "ma20": 149.49,
+        "ma60": 131.81,
+        "high": 177.41,
+        "low": 97.08,
+        "highDate": "2026-02-05",
+        "lowDate": "2026-07-10",
         "count": 250,
-        "ret20": 5.5,
-        "ret60": -20.2,
-        "vol": 37.7,
-        "mdd": -46.1
+        "ret20": 15.2,
+        "ret60": 38.9,
+        "vol": 40.6,
+        "mdd": -43.4
       },
-      "dividendYield": 3.19
+      "dividendYield": 4.28
     },
-    "603259": {
-      "name": "药明康德",
-      "total": 76,
-      "base": 86,
+    "600887": {
+      "name": "伊利股份",
+      "total": 74,
+      "base": 73,
       "val": 67,
-      "trend": 74,
-      "risk": 70,
+      "trend": 81,
+      "risk": 88,
       "weights": 4,
       "financial": false,
       "keys": {
@@ -870,28 +546,352 @@
         ]
       },
       "stats": {
-        "pos": 81.6,
-        "last": 156.86,
-        "ma20": 152.01,
-        "ma60": 149.89,
+        "pos": 91.6,
+        "last": 34.03,
+        "ma20": 33.75,
+        "ma60": 31.09,
+        "high": 35.01,
+        "low": 23.34,
+        "highDate": "2026-12-15",
+        "lowDate": "2026-07-01",
+        "count": 250,
+        "ret20": 6.3,
+        "ret60": 27.9,
+        "vol": 21.5,
+        "mdd": -15.6
+      },
+      "dividendYield": 5.29
+    },
+    "600900": {
+      "name": "长江电力",
+      "total": 73,
+      "base": 73,
+      "val": 66,
+      "trend": 75,
+      "risk": 95,
+      "weights": 4,
+      "financial": false,
+      "keys": {
+        "base": [
+          "roe",
+          "margin",
+          "debt",
+          "cash"
+        ],
+        "val": [
+          "pe",
+          "pb",
+          "pos"
+        ],
+        "trend": [
+          "ma",
+          "ret"
+        ],
+        "risk": [
+          "vol",
+          "mdd"
+        ]
+      },
+      "stats": {
+        "pos": 85.6,
+        "last": 31.12,
+        "ma20": 30.72,
+        "ma60": 30.22,
+        "high": 32.25,
+        "low": 24.38,
+        "highDate": "2026-11-25",
+        "lowDate": "2026-01-29",
+        "count": 250,
+        "ret20": 0.3,
+        "ret60": 9,
+        "vol": 15.6,
+        "mdd": -9
+      },
+      "dividendYield": 3.21
+    },
+    "601012": {
+      "name": "隆基绿能",
+      "total": 39,
+      "base": 22,
+      "val": 56,
+      "trend": 37,
+      "risk": 60,
+      "weights": 4,
+      "financial": false,
+      "keys": {
+        "base": [
+          "roe",
+          "margin",
+          "debt"
+        ],
+        "val": [
+          "pe",
+          "pb",
+          "pos"
+        ],
+        "trend": [
+          "ma",
+          "ret"
+        ],
+        "risk": [
+          "vol",
+          "mdd"
+        ]
+      },
+      "stats": {
+        "pos": 0.7,
+        "last": 10,
+        "ma20": 10.62,
+        "ma60": 11.06,
+        "high": 20.05,
+        "low": 9.93,
+        "highDate": "2026-01-26",
+        "lowDate": "2026-12-25",
+        "count": 250,
+        "ret20": -9,
+        "ret60": -7.5,
+        "vol": 26.9,
+        "mdd": -48.7
+      },
+      "dividendYield": null
+    },
+    "601088": {
+      "name": "中国神华",
+      "total": 71,
+      "base": 69,
+      "val": 68,
+      "trend": 77,
+      "risk": 78,
+      "weights": 4,
+      "financial": false,
+      "keys": {
+        "base": [
+          "roe",
+          "margin",
+          "debt",
+          "cash"
+        ],
+        "val": [
+          "pe",
+          "pb",
+          "pos"
+        ],
+        "trend": [
+          "ma",
+          "ret"
+        ],
+        "risk": [
+          "vol",
+          "mdd"
+        ]
+      },
+      "stats": {
+        "pos": 92.2,
+        "last": 51.73,
+        "ma20": 50.35,
+        "ma60": 50.01,
+        "high": 53,
+        "low": 36.72,
+        "highDate": "2026-11-26",
+        "lowDate": "2026-06-30",
+        "count": 250,
+        "ret20": 2.7,
+        "ret60": 9.1,
+        "vol": 27.4,
+        "mdd": -24
+      },
+      "dividendYield": 3.89
+    },
+    "601166": {
+      "name": "兴业银行",
+      "total": 64,
+      "base": 39,
+      "val": 80,
+      "trend": 77,
+      "risk": 89,
+      "weights": 4,
+      "financial": true,
+      "keys": {
+        "base": [
+          "roe",
+          "cash"
+        ],
+        "val": [
+          "pe",
+          "pb",
+          "pos"
+        ],
+        "trend": [
+          "ma",
+          "ret"
+        ],
+        "risk": [
+          "vol",
+          "mdd"
+        ]
+      },
+      "stats": {
+        "pos": 84.8,
+        "last": 20.01,
+        "ma20": 19.54,
+        "ma60": 19.35,
+        "high": 20.65,
+        "low": 16.44,
+        "highDate": "2026-11-25",
+        "lowDate": "2026-06-29",
+        "count": 250,
+        "ret20": 2.2,
+        "ret60": 12.6,
+        "vol": 16.1,
+        "mdd": -18.8
+      },
+      "dividendYield": 5.33
+    },
+    "601318": {
+      "name": "中国平安",
+      "total": 76,
+      "base": 69,
+      "val": 90,
+      "trend": 69,
+      "risk": 75,
+      "weights": 4,
+      "financial": true,
+      "keys": {
+        "base": [
+          "roe",
+          "cash"
+        ],
+        "val": [
+          "pe",
+          "pb",
+          "pos"
+        ],
+        "trend": [
+          "ma",
+          "ret"
+        ],
+        "risk": [
+          "vol",
+          "mdd"
+        ]
+      },
+      "stats": {
+        "pos": 35,
+        "last": 55.1,
+        "ma20": 54.75,
+        "ma60": 53.81,
+        "high": 72.15,
+        "low": 45.92,
+        "highDate": "2026-01-06",
+        "lowDate": "2026-06-29",
+        "count": 250,
+        "ret20": -1.3,
+        "ret60": 5.2,
+        "vol": 18,
+        "mdd": -35.4
+      },
+      "dividendYield": 4.95
+    },
+    "601899": {
+      "name": "紫金矿业",
+      "total": 74,
+      "base": 84,
+      "val": 92,
+      "trend": 40,
+      "risk": 54,
+      "weights": 4,
+      "financial": false,
+      "keys": {
+        "base": [
+          "roe",
+          "margin",
+          "debt",
+          "cash"
+        ],
+        "val": [
+          "pe",
+          "pb",
+          "pos"
+        ],
+        "trend": [
+          "ma",
+          "ret"
+        ],
+        "risk": [
+          "vol",
+          "mdd"
+        ]
+      },
+      "stats": {
+        "pos": 9.4,
+        "last": 24.58,
+        "ma20": 24.76,
+        "ma60": 26.58,
+        "high": 44.14,
+        "low": 22.56,
+        "highDate": "2026-01-29",
+        "lowDate": "2026-11-20",
+        "count": 250,
+        "ret20": -1.3,
+        "ret60": -16.5,
+        "vol": 36.7,
+        "mdd": -46.1
+      },
+      "dividendYield": 3.25
+    },
+    "603259": {
+      "name": "药明康德",
+      "total": 76,
+      "base": 86,
+      "val": 68,
+      "trend": 72,
+      "risk": 71,
+      "weights": 4,
+      "financial": false,
+      "keys": {
+        "base": [
+          "roe",
+          "margin",
+          "debt",
+          "cash"
+        ],
+        "val": [
+          "pe",
+          "pb",
+          "pos"
+        ],
+        "trend": [
+          "ma",
+          "ret"
+        ],
+        "risk": [
+          "vol",
+          "mdd"
+        ]
+      },
+      "stats": {
+        "pos": 79.5,
+        "last": 155,
+        "ma20": 152.11,
+        "ma60": 149.64,
         "high": 173.09,
         "low": 85,
         "highDate": "2026-08-20",
         "lowDate": "2026-03-23",
         "count": 250,
-        "ret20": 6.7,
-        "ret60": -6.6,
-        "vol": 41,
+        "ret20": 1,
+        "ret60": -4.2,
+        "vol": 40.6,
         "mdd": -19.5
       },
-      "dividendYield": 1.33
+      "dividendYield": 1.35
     },
     "688981": {
       "name": "中芯国际",
-      "total": 52,
+      "total": 51,
       "base": 61,
-      "val": 43,
-      "trend": 52,
+      "val": 45,
+      "trend": 45,
       "risk": 42,
       "weights": 4,
       "financial": false,
@@ -917,18 +917,18 @@
         ]
       },
       "stats": {
-        "pos": 26.2,
-        "last": 113.5,
-        "ma20": 124.23,
-        "ma60": 114.16,
+        "pos": 21.6,
+        "last": 109.55,
+        "ma20": 121.98,
+        "ma60": 113.97,
         "high": 176.34,
         "low": 91.2,
         "highDate": "2026-07-10",
         "lowDate": "2026-04-07",
         "count": 250,
-        "ret20": -2.6,
-        "ret60": -6.5,
-        "vol": 55.5,
+        "ret20": -19.3,
+        "ret60": -6,
+        "vol": 56.2,
         "mdd": -44.1
       },
       "dividendYield": null
@@ -938,7 +938,7 @@
       "total": 74,
       "base": 65,
       "val": 80,
-      "trend": 72,
+      "trend": 73,
       "risk": 93,
       "weights": 4,
       "financial": true,
@@ -962,28 +962,28 @@
         ]
       },
       "stats": {
-        "pos": 83.8,
-        "last": 12.06,
-        "ma20": 12.04,
-        "ma60": 11.83,
+        "pos": 84.5,
+        "last": 12.08,
+        "ma20": 12.02,
+        "ma60": 11.86,
         "high": 12.51,
         "low": 9.74,
         "highDate": "2026-11-23",
         "lowDate": "2026-07-01",
         "count": 250,
-        "ret20": -3.1,
-        "ret60": 6.3,
+        "ret20": -1.1,
+        "ret60": 6.9,
         "vol": 16.9,
         "mdd": -11.4
       },
-      "dividendYield": 5.05
+      "dividendYield": 5.04
     },
-    "000333": {
-      "name": "美的集团",
-      "total": 74,
-      "base": 69,
-      "val": 71,
-      "trend": 76,
+    "000651": {
+      "name": "格力电器",
+      "total": 71,
+      "base": 65,
+      "val": 81,
+      "trend": 59,
       "risk": 92,
       "weights": 4,
       "financial": false,
@@ -1009,75 +1009,28 @@
         ]
       },
       "stats": {
-        "pos": 92.1,
-        "last": 94.32,
-        "ma20": 93.03,
-        "ma60": 89.07,
-        "high": 96.6,
-        "low": 67.56,
-        "highDate": "2026-12-15",
-        "lowDate": "2026-03-30",
-        "count": 250,
-        "ret20": 0.3,
-        "ret60": 15,
-        "vol": 20.1,
-        "mdd": -11
-      },
-      "dividendYield": 4.56
-    },
-    "000651": {
-      "name": "格力电器",
-      "total": 71,
-      "base": 65,
-      "val": 81,
-      "trend": 57,
-      "risk": 93,
-      "weights": 4,
-      "financial": false,
-      "keys": {
-        "base": [
-          "roe",
-          "margin",
-          "debt",
-          "cash"
-        ],
-        "val": [
-          "pe",
-          "pb",
-          "pos"
-        ],
-        "trend": [
-          "ma",
-          "ret"
-        ],
-        "risk": [
-          "vol",
-          "mdd"
-        ]
-      },
-      "stats": {
-        "pos": 68,
-        "last": 39.12,
-        "ma20": 39.79,
-        "ma60": 39.3,
+        "pos": 71.2,
+        "last": 39.35,
+        "ma20": 39.72,
+        "ma60": 39.33,
         "high": 41.4,
         "low": 34.27,
         "highDate": "2026-12-08",
         "lowDate": "2026-06-22",
         "count": 250,
-        "ret20": -3.9,
-        "ret60": 2,
-        "vol": 19.8,
+        "ret20": -1.6,
+        "ret60": 2.5,
+        "vol": 19.9,
         "mdd": -9.7
       },
-      "dividendYield": 7.67
+      "dividendYield": 7.62
     },
     "000858": {
       "name": "五 粮 液",
       "total": 69,
       "base": 63,
-      "val": 81,
-      "trend": 61,
+      "val": 82,
+      "trend": 60,
       "risk": 72,
       "weights": 4,
       "financial": false,
@@ -1103,28 +1056,28 @@
         ]
       },
       "stats": {
-        "pos": 19.2,
-        "last": 75.75,
-        "ma20": 75.78,
-        "ma60": 73.67,
+        "pos": 17.3,
+        "last": 74.97,
+        "ma20": 76.07,
+        "ma60": 73.87,
         "high": 108.59,
         "low": 67.94,
         "highDate": "2025-12-17",
         "lowDate": "2026-07-09",
         "count": 250,
-        "ret20": 6.4,
-        "ret60": 7.7,
-        "vol": 22.3,
+        "ret20": 3.8,
+        "ret60": 8.8,
+        "vol": 22.2,
         "mdd": -36.9
       },
-      "dividendYield": 6.81
+      "dividendYield": 6.88
     },
     "002594": {
       "name": "比亚迪",
       "total": 63,
       "base": 57,
-      "val": 83,
-      "trend": 42,
+      "val": 84,
+      "trend": 39,
       "risk": 72,
       "weights": 4,
       "financial": false,
@@ -1150,21 +1103,21 @@
         ]
       },
       "stats": {
-        "pos": 7.2,
-        "last": 74.24,
-        "ma20": 74.47,
-        "ma60": 79.37,
+        "pos": 5,
+        "last": 73.35,
+        "ma20": 74.27,
+        "ma60": 79.05,
         "high": 111.46,
         "low": 71.34,
         "highDate": "2026-03-23",
         "lowDate": "2026-12-10",
         "count": 250,
-        "ret20": 0.8,
-        "ret60": -13.5,
+        "ret20": -3.5,
+        "ret60": -12,
         "vol": 26.9,
         "mdd": -33.3
       },
-      "dividendYield": 0.48
+      "dividendYield": 0.49
     },
     "002415": {
       "name": "海康威视",
@@ -1197,29 +1150,76 @@
         ]
       },
       "stats": {
-        "pos": 80.7,
-        "last": 36.44,
-        "ma20": 35.15,
-        "ma60": 34.44,
+        "pos": 81.6,
+        "last": 36.55,
+        "ma20": 35.39,
+        "ma60": 34.59,
         "high": 38.63,
-        "low": 27.31,
+        "low": 27.35,
         "highDate": "2026-08-03",
-        "lowDate": "2025-12-16",
+        "lowDate": "2025-12-17",
         "count": 250,
-        "ret20": 9.8,
-        "ret60": 10.1,
-        "vol": 23,
+        "ret20": 6.7,
+        "ret60": 13.7,
+        "vol": 22.6,
         "mdd": -15.9
       },
-      "dividendYield": 3.57
+      "dividendYield": 3.56
+    },
+    "000333": {
+      "name": "美的集团",
+      "total": 74,
+      "base": 69,
+      "val": 71,
+      "trend": 78,
+      "risk": 92,
+      "weights": 4,
+      "financial": false,
+      "keys": {
+        "base": [
+          "roe",
+          "margin",
+          "debt",
+          "cash"
+        ],
+        "val": [
+          "pe",
+          "pb",
+          "pos"
+        ],
+        "trend": [
+          "ma",
+          "ret"
+        ],
+        "risk": [
+          "vol",
+          "mdd"
+        ]
+      },
+      "stats": {
+        "pos": 95.3,
+        "last": 95.24,
+        "ma20": 93.32,
+        "ma60": 89.53,
+        "high": 96.6,
+        "low": 67.56,
+        "highDate": "2026-12-15",
+        "lowDate": "2026-03-30",
+        "count": 250,
+        "ret20": 2.9,
+        "ret60": 16.8,
+        "vol": 20.2,
+        "mdd": -11
+      },
+      "dividendYield": 4.51
     },
     "000725": {
       "name": "京东方Ａ",
       "total": 56,
       "base": 50,
-      "val": 82,
-      "trend": 34,
-      "risk": 50,
+      "val": 83,
+      "trend": 30,
+      "risk": 49,
       "weights": 4,
       "financial": false,
       "keys": {
@@ -1244,68 +1244,21 @@
         ]
       },
       "stats": {
-        "pos": 7.9,
-        "last": 4.24,
-        "ma20": 4.41,
-        "ma60": 4.68,
+        "pos": 5.4,
+        "last": 4.1,
+        "ma20": 4.34,
+        "ma60": 4.62,
         "high": 9.5,
         "low": 3.79,
         "highDate": "2026-07-02",
         "lowDate": "2026-03-23",
         "count": 250,
-        "ret20": -5.8,
-        "ret60": -29.6,
+        "ret20": -13.9,
+        "ret60": -29.3,
         "vol": 35.5,
-        "mdd": -54.1
+        "mdd": -54.9
       },
-      "dividendYield": 1.32
-    },
-    "002027": {
-      "name": "分众传媒",
-      "total": 83,
-      "base": 93,
-      "val": 80,
-      "trend": 76,
-      "risk": 64,
-      "weights": 4,
-      "financial": false,
-      "keys": {
-        "base": [
-          "roe",
-          "margin",
-          "debt",
-          "cash"
-        ],
-        "val": [
-          "pe",
-          "pb",
-          "pos"
-        ],
-        "trend": [
-          "ma",
-          "ret"
-        ],
-        "risk": [
-          "vol",
-          "mdd"
-        ]
-      },
-      "stats": {
-        "pos": 32.6,
-        "last": 5.6,
-        "ma20": 5.51,
-        "ma60": 5.34,
-        "high": 8.08,
-        "low": 4.4,
-        "highDate": "2026-01-13",
-        "lowDate": "2026-06-29",
-        "count": 250,
-        "ret20": 7.1,
-        "ret60": 17.9,
-        "vol": 27.9,
-        "mdd": -42.1
-      },
-      "dividendYield": 4.29
+      "dividendYield": 1.37
     },
     "002304": {
       "name": "洋河股份",
@@ -1338,28 +1291,28 @@
         ]
       },
       "stats": {
-        "pos": 19.1,
-        "last": 39.3,
-        "ma20": 37.78,
-        "ma60": 37.12,
+        "pos": 19.6,
+        "last": 39.45,
+        "ma20": 38.24,
+        "ma60": 37.19,
         "high": 63.23,
         "low": 33.66,
         "highDate": "2026-01-20",
         "lowDate": "2026-11-27",
         "count": 250,
-        "ret20": 15.6,
-        "ret60": 3.3,
-        "vol": 24.7,
+        "ret20": 14.3,
+        "ret60": 6.6,
+        "vol": 24.6,
         "mdd": -45.8
       },
-      "dividendYield": 3.74
+      "dividendYield": 3.73
     },
     "002475": {
       "name": "立讯精密",
-      "total": 61,
+      "total": 57,
       "base": 50,
-      "val": 82,
-      "trend": 58,
+      "val": 86,
+      "trend": 35,
       "risk": 48,
       "weights": 4,
       "financial": false,
@@ -1385,21 +1338,62 @@
         ]
       },
       "stats": {
-        "pos": 13.8,
-        "last": 48.53,
-        "ma20": 47.98,
-        "ma60": 48.03,
+        "pos": 4.7,
+        "last": 45.07,
+        "ma20": 47.51,
+        "ma60": 47.87,
         "high": 81.47,
         "low": 43.27,
         "highDate": "2026-05-13",
         "lowDate": "2026-12-11",
         "count": 250,
-        "ret20": 4.7,
-        "ret60": -10.5,
-        "vol": 46.5,
+        "ret20": -11.6,
+        "ret60": -9.4,
+        "vol": 46.1,
         "mdd": -44.3
       },
-      "dividendYield": 0.97
+      "dividendYield": 1.04
+    },
+    "002027": {
+      "name": "分众传媒",
+      "total": 76,
+      "base": null,
+      "val": 80,
+      "trend": 76,
+      "risk": 65,
+      "weights": 3,
+      "financial": false,
+      "keys": {
+        "val": [
+          "pe",
+          "pb",
+          "pos"
+        ],
+        "trend": [
+          "ma",
+          "ret"
+        ],
+        "risk": [
+          "vol",
+          "mdd"
+        ]
+      },
+      "stats": {
+        "pos": 32.6,
+        "last": 5.6,
+        "ma20": 5.55,
+        "ma60": 5.37,
+        "high": 8.08,
+        "low": 4.4,
+        "highDate": "2026-01-13",
+        "lowDate": "2026-06-29",
+        "count": 250,
+        "ret20": 6.5,
+        "ret60": 19.7,
+        "vol": 27.6,
+        "mdd": -42.1
+      },
+      "dividendYield": 4.29
     }
   }
 }
